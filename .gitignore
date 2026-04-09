@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Secrets (dados sensíveis)
+.streamlit/secrets.toml
+
+# Dados locais
+data/
